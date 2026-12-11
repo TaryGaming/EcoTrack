@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<emissionFactors>
+  <transport unit="kg CO2e per km">
+    <car>0.21</car><bike>0.10</bike><bus>0.08</bus><train>0.04</train><cycle>0</cycle>
+  </transport>
+  <electricity unit="kg CO2e per kWh">0.70</electricity>
+  <lifestyle unit="kg CO2e per month">
+    <diet><plant>90</plant><mixed>150</mixed><meat>220</meat></diet>
+    <consumption><low>45</low><average>90</average><high>150</high></consumption>
+  </lifestyle>
+</emissionFactors>
